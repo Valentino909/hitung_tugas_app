@@ -1,0 +1,169 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 24px 22px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+h1 { font-size: 22px; margin-bottom: 20px; text-align: center; }
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+  margin-top: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  font-size: 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+input:focus { outline: none; border-color: #667eea; }
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  background: #f0f0f0;
+  padding: 4px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+.tab {
+  flex: 1;
+  padding: 10px 6px;
+  border: none;
+  background: transparent;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #888;
+  cursor: pointer;
+}
+.tab.active {
+  background: #fff;
+  color: #667eea;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.tarif-group { display: flex; gap: 10px; }
+.tarif {
+  flex: 1;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #e0e0e0;
+  background: #f5f5f5;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.tarif.active {
+  background: #667eea;
+  color: #fff;
+  border-color: #667eea;
+}
+
+.stepper { display: flex; gap: 8px; align-items: stretch; }
+.stepper input { flex: 1; }
+.step {
+  width: 52px;
+  font-size: 24px;
+  font-weight: 700;
+  border: 2px solid #e0e0e0;
+  background: #f5f5f5;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #667eea;
+}
+.step:active { background: #e5e9ff; }
+
+.menu { display: none; }
+.menu.active { display: block; }
+
+.total-box {
+  margin-top: 20px;
+  background: #f0f4ff;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+}
+.total-box span { font-size: 14px; color: #666; }
+.total-box strong {
+  display: block;
+  font-size: 30px;
+  color: #667eea;
+  margin-top: 4px;
+}
+.total-box small {
+  display: block;
+  font-size: 13px;
+  color: #888;
+  margin-top: 6px;
+}
+
+.riwayat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+  margin: 16px 0 10px;
+}
+#hapus-riwayat {
+  border: none;
+  background: #ffe5e5;
+  color: #d63031;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.riwayat-list {
+  list-style: none;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.riwayat-list li {
+  background: #f7f7f7;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.riwayat-list li:hover { background: #eef1ff; }
+.riwayat-list li.empty {
+  background: transparent;
+  color: #aaa;
+  text-align: center;
+  cursor: default;
+  justify-content: center;
+}
+.riwayat-list li .tgl {
+  font-size: 11px;
+  color: #999;
+  white-space: nowrap;
+}

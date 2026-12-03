@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Tambahkan ini -->
+  <link rel="manifest" href="manifest.json">
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hitung Tugas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>💰 Hitung Tugas</h1>
+
+    <div class="tabs">
+      <button class="tab active" data-menu="hitung">Hitung</button>
+      <button class="tab" data-menu="target">Target</button>
+      <button class="tab" data-menu="riwayat">Riwayat</button>
+    </div>
+
+    <div id="tarif-section">
+      <label>Tarif</label>
+      <div class="tarif-group">
+        <button class="tarif active" data-tarif="6400">6.400</button>
+        <button class="tarif" data-tarif="8000">8.000</button>
+      </div>
+    </div>
+
+    <div id="menu-hitung" class="menu active">
+      <label>Jumlah tugas</label>
+      <div class="stepper">
+        <button class="step" id="kurang">−</button>
+        <input type="text" id="jumlah" placeholder="0" inputmode="numeric">
+        <button class="step" id="tambah">+</button>
+      </div>
+
+      <div class="total-box">
+        <span>Total</span>
+        <strong id="total">Rp 0</strong>
+      </div>
+    </div>
+
+    <div id="menu-target" class="menu">
+      <label>Target uang</label>
+      <input type="text" id="target" placeholder="500.000" inputmode="numeric">
+
+      <div class="total-box">
+        <span>Butuh tugas</span>
+        <strong id="butuh">0 tugas</strong>
+        <small id="total-nyata"></small>
+      </div>
+    </div>
+
+    <div id="menu-riwayat" class="menu">
+      <div class="riwayat-header">
+        <span>Riwayat (maks 20)</span>
+        <button id="hapus-riwayat">Hapus semua</button>
+      </div>
+      <ul id="riwayat-list" class="riwayat-list">
+        <li class="empty">Belum ada riwayat</li>
+      </ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
